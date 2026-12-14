@@ -9,230 +9,64 @@
 
 <meta name="description" content="Use CathyHub Tools for free online image compression, resizing, cropping, file conversion and PDF tools. Fast, simple and easy to use.">
 <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cathyhub.in/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CathyHub Tools – Free Online Image & PDF Tools">
+<meta property="og:description" content="Compress, resize, crop, convert images and create PDFs online with free CathyHub tools.">
+<meta property="og:url" content="https://cathyhub.in/">
+<meta property="og:site_name" content="CathyHub">
+<meta name="twitter:card" content="summary">
 <meta name="keywords" content="CathyHub, image compressor, image resizer, image cropper, image converter, image to PDF, JPG to PDF, PNG to PDF, online image tools">
 
 <style>
-:root{--blue:#2563eb;--purple:#7c3aed;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--bg:#f7f9ff}
+
+:root{--blue:#4f46e5;--purple:#7c3aed;--ink:#172033;--muted:#64748b;--line:#e4e8f2;--bg:#f7f8ff}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-
-body{
-margin:0;
-font-family:Arial,Helvetica,sans-serif;
-color:var(--ink);
-background:linear-gradient(180deg,#eef4ff 0%,#fff 48%,#f8fafc 100%)
-}
-
-nav{
-height:72px;
-background:rgba(255,255,255,.96);
-border-bottom:1px solid var(--line);
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:0 7%;
-position:sticky;
-top:0;
-z-index:20
-}
-
-.logo{
-font-size:27px;
-font-weight:900;
-text-decoration:none;
-color:var(--blue)
-}
-
-.logo span{color:var(--purple)}
-
-.navlinks{
-display:flex;
-gap:25px
-}
-
-.navlinks a{
-color:#334155;
-text-decoration:none;
-font-weight:700
-}
-
-.hero{
-text-align:center;
-padding:78px 20px 58px
-}
-
-.pill{
-display:inline-block;
-background:#e8efff;
-color:#3159c9;
-padding:9px 16px;
-border-radius:999px;
-font-weight:800;
-font-size:14px
-}
-
-h1{
-font-size:52px;
-line-height:1.08;
-margin:20px auto 16px;
-max-width:850px;
-letter-spacing:-1px
-}
-
-.hero p{
-max-width:700px;
-margin:auto;
-color:var(--muted);
-font-size:19px;
-line-height:1.7
-}
-
-.tools{
-max-width:1080px;
-margin:10px auto 75px;
-padding:0 20px;
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:26px
-}
-
-.card{
-background:#fff;
-border:1px solid var(--line);
-border-radius:26px;
-padding:32px;
-box-shadow:0 18px 50px rgba(30,41,59,.09);
-transition:.2s
-}
-
-.card:hover{
-transform:translateY(-4px);
-box-shadow:0 24px 60px rgba(30,41,59,.13)
-}
-
-.icon{
-width:66px;
-height:66px;
-border-radius:18px;
-display:grid;
-place-items:center;
-font-size:34px;
-background:#eef4ff
-}
-
-.card h2{
-font-size:30px;
-margin:18px 0 9px
-}
-
-.card p{
-color:var(--muted);
-line-height:1.7;
-min-height:82px
-}
-
-.tags{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
-margin:20px 0 26px
-}
-
-.tags span{
-background:#f1f5f9;
-color:#475569;
-padding:7px 11px;
-border-radius:999px;
-font-size:13px;
-font-weight:700
-}
-
-.btn{
-display:inline-block;
-text-decoration:none;
-color:#fff;
-background:linear-gradient(135deg,var(--blue),var(--purple));
-padding:14px 22px;
-border-radius:13px;
-font-weight:900
-}
-
-.about{
-max-width:900px;
-margin:0 auto 75px;
-padding:0 20px;
-text-align:center
-}
-
-.about h2{
-font-size:34px
-}
-
-.about p{
-color:var(--muted);
-line-height:1.8;
-font-size:17px
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:16px;
-margin-top:28px
-}
-
-.mini{
-background:#fff;
-border:1px solid var(--line);
-border-radius:18px;
-padding:20px
-}
-
-.mini strong{
-display:block;
-margin-bottom:7px
-}
-
-.mini span{
-color:var(--muted);
-font-size:14px
-}
-
-footer{
-background:#111827;
-color:#cbd5e1;
-text-align:center;
-padding:32px 20px;
-font-size:14px
-}
-
-footer .footerlinks{
-margin-top:10px
-}
-
-footer a{
-color:#fff;
-text-decoration:none;
-margin:0 8px
-}
-
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 12% 0%,#e4eaff 0,transparent 38%),radial-gradient(ellipse at 90% 12%,#f0e7ff 0,transparent 34%),linear-gradient(180deg,#fbfcff,#f6f8ff 58%,#fff)}
+nav{min-height:76px;background:rgba(255,255,255,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(226,232,240,.9);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));position:sticky;top:0;z-index:20}
+.logo{font-size:28px;font-weight:900;letter-spacing:-1px;text-decoration:none;color:#3730a3}.logo span{color:#9333ea}
+.navlinks{display:flex;gap:27px}.navlinks a{color:#334155;text-decoration:none;font-weight:700;font-size:14px;transition:color .2s}.navlinks a:hover{color:var(--blue)}
+.hero{text-align:center;padding:92px 20px 70px;position:relative}
+.pill{display:inline-flex;align-items:center;gap:7px;background:#eef0ff;color:#4338ca;padding:10px 17px;border:1px solid #dfe3ff;border-radius:999px;font-weight:800;font-size:13px;box-shadow:0 5px 18px #4f46e510}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.06;margin:23px auto 18px;max-width:900px;letter-spacing:-2.2px;color:#171b3b}
+.hero p{max-width:700px;margin:auto;color:var(--muted);font-size:clamp(16px,2vw,19px);line-height:1.75}
+.tools{max-width:1120px;margin:0 auto 88px;padding:0 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}
+.card{background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 14px 42px rgba(36,48,90,.07);transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--blue),var(--purple));opacity:.85}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 55px rgba(36,48,90,.13);border-color:#cbd2ff}
+.icon{width:66px;height:66px;border-radius:19px;display:grid;place-items:center;font-size:33px;background:linear-gradient(145deg,#eef2ff,#f4eaff);box-shadow:inset 0 0 0 1px #e4e7ff}
+.card h2{font-size:27px;letter-spacing:-.7px;margin:18px 0 9px;color:#20234a}
+.card p{color:var(--muted);line-height:1.75;min-height:78px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:19px 0 25px}
+.tags span{background:#f3f5fb;color:#475569;border:1px solid #e8ebf4;padding:7px 11px;border-radius:999px;font-size:12px;font-weight:750}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#fff;background:linear-gradient(110deg,var(--blue),var(--purple));padding:13px 20px;border-radius:12px;font-weight:850;box-shadow:0 8px 20px rgba(79,70,229,.2);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 11px 24px rgba(79,70,229,.28)}
+.about{max-width:960px;margin:0 auto 85px;padding:0 22px;text-align:center}
+.about h2{font-size:clamp(29px,4vw,38px);letter-spacing:-1px;color:#20234a;margin:0 0 13px}
+.about>p{color:var(--muted);line-height:1.85;font-size:17px;max-width:760px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.mini{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px 18px;box-shadow:0 8px 25px rgba(36,48,90,.045)}
+.mini strong{display:block;margin-bottom:8px;font-size:16px;color:#272b55}
+.mini span{color:var(--muted);font-size:14px;line-height:1.6}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:34px 20px;font-size:14px}
+footer .footerlinks{margin-top:13px}
+footer a{color:#fff;text-decoration:none;margin:0 10px;font-weight:650}
+footer a:hover{text-decoration:underline}
 @media(max-width:750px){
-nav{padding:0 20px}
-.navlinks{gap:12px}
-.navlinks a:nth-child(n+2){display:none}
-.hero{padding-top:55px}
-h1{font-size:38px}
-.tools{grid-template-columns:1fr}
-.grid{grid-template-columns:1fr}
-.card p{min-height:auto}
+ nav{min-height:66px;padding:0 18px}.logo{font-size:25px}.navlinks{gap:14px}.navlinks a{font-size:13px}.navlinks a:nth-child(n+2){display:none}
+ .hero{padding:65px 20px 48px}h1{letter-spacing:-1.3px}.tools{grid-template-columns:1fr;gap:17px;margin-bottom:65px;padding:0 16px}
+ .card{padding:24px;border-radius:20px}.card h2{font-size:25px}.card p{min-height:0}.grid{grid-template-columns:1fr}.about{margin-bottom:65px}
 }
+@media(min-width:751px){.card:last-child{grid-column:1/-1;max-width:calc(50% - 12px);width:100%;justify-self:center}}
+
 </style>
 </head>
 
 <body>
 
 <nav>
-<a class="logo" href="#">Cathy<span>Hub</span></a>
+<a class="logo" href="https://cathyhub.in/">Cathy<span>Hub</span></a>
 
 <div class="navlinks">
 <a href="#tools">Tools</a>
