@@ -1,28 +1,22 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-    <loc>https://tools.cathyhub.shop/</loc>
+    <loc>https://cathyhub.in/</loc>
   </url>
-
   <url>
-    <loc>https://compressor.cathyhub.shop/</loc>
+    <loc>https://compressor.cathyhub.in/</loc>
   </url>
-
   <url>
-    <loc>https://resizer.cathyhub.shop/</loc>
+    <loc>https://resizer.cathyhub.in/</loc>
   </url>
-
   <url>
-    <loc>https://cropper.cathyhub.shop/</loc>
+    <loc>https://cropper.cathyhub.in/</loc>
   </url>
-
   <url>
-    <loc>https://converter.cathyhub.shop/</loc>
+    <loc>https://image-converter.cathyhub.in/</loc>
   </url>
-
   <url>
-    <loc>https://pdf.cathyhub.shop/</loc>
+    <loc>https://image-to-pdf.cathyhub.in/</loc>
   </url>
-
 </urlset>
